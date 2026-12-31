@@ -1,2 +1,3 @@
-config details will be added soon
+config details will be added
+
 
